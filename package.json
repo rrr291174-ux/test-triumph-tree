@@ -4,7 +4,6 @@
   "version": "0.0.0",
   "homepage": "https://rrr291174-ux.github.io/test-triumph/",
   "type": "module",
-
   "scripts": {
     "dev": "vite --port 8080",
     "build": "vite build",
@@ -16,7 +15,6 @@
     "test": "vitest run",
     "test:watch": "vitest"
   },
-
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
     "@radix-ui/react-accordion": "^1.2.11",
@@ -70,9 +68,10 @@
     "vaul": "^0.9.9",
     "zod": "^3.25.76"
   },
-
   "devDependencies": {
     "@eslint/js": "^9.32.0",
+    "@lovable.dev/vite-plugin-dev-server-bridge": "^1.0.2",
+    "@lovable.dev/vite-plugin-hmr-gate": "^1.8.3",
     "@tailwindcss/typography": "^0.5.16",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.0.0",
@@ -84,6 +83,7 @@
     "eslint": "^9.32.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
+    "gh-pages": "^6.1.1",
     "globals": "^15.15.0",
     "jsdom": "^20.0.3",
     "lovable-tagger": "^1.1.13",
@@ -92,7 +92,6 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.38.0",
     "vite": "^5.4.19",
-    "vitest": "^3.2.4",
-    "gh-pages": "^6.1.1"
+    "vitest": "^3.2.4"
   }
 }
